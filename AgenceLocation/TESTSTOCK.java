@@ -21,8 +21,6 @@ public class TESTSTOCK {
 		System.out.println("\n--- Recherche ---");
 		System.out.println(s.Recherche("MAT02"));
 		System.out.println(s.Recherche("XXX"));
-
-		
 		System.out.println("\n--- Modification ---");
 		s.ChangeMat("MAT01", 20, "Gros marteau");
 		Material m = s.Recherche("MAT01");

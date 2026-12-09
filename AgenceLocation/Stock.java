@@ -65,7 +65,7 @@ public class Stock{
 
 	@Override
 	public String toString() {
-		return "Stock [Stock=" + Stock + ", getClass()=" + getClass() + ", hashCode()=" + hashCode() + ", toString()="
+		return "Stock [Stock=" + Stock + ", getClass()=" + getClass() +  "toString()="
 				+ super.toString() + "]";
 	}
 	
