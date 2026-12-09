@@ -40,4 +40,12 @@ public class Parc {
 		}
 		
 	}
+
+	@Override
+	public String toString() {
+		return "Parc [Parc=" + Parc + ", getClass()=" + getClass() + ", hashCode()=" + hashCode() + ", toString()="
+				+ super.toString() + "]";
+	}
+	
+	
 }

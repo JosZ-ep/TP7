@@ -34,10 +34,16 @@ public class TESTSTOCK {
 		System.out.println("Location: " + s.Recherche("MAT03").getLocation());
 		s.Location("MAT03", "Entreprise");
 		System.out.println("Location: " + s.Recherche("MAT03").getLocation());
-
+		
+		
+		System.out.println(m1);
 		
 		System.out.println("\n--- Suppression ---");
 		s.DeleteMat("MAT02");
 		s.AfficherEquipement();
+		
+		
+		
+		System.out.println(s);
 	}
 }
